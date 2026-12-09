@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="RTS" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/RTS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/RTS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="AI/AI_STUPID.hpp" />
+		<Unit filename="bot/bot.hpp" />
+		<Unit filename="building/Building.cpp" />
+		<Unit filename="building/Building.hpp" />
+		<Unit filename="building/Core.cpp" />
+		<Unit filename="building/Core.hpp" />
+		<Unit filename="building/Dungeon.cpp" />
+		<Unit filename="building/Dungeon.hpp" />
+		<Unit filename="code.hpp" />
+		<Unit filename="core/Address.hpp" />
+		<Unit filename="core/Effect.hpp" />
+		<Unit filename="core/General_Stats.hpp" />
+		<Unit filename="core/Position.hpp" />
+		<Unit filename="core/Specifications.hpp" />
+		<Unit filename="core/Stat_Growth.hpp" />
+		<Unit filename="core/Time_Reservation.hpp" />
+		<Unit filename="core/Type_Definitions.hpp" />
+		<Unit filename="core/Types.hpp" />
+		<Unit filename="core/Unit_Stats.hpp" />
+		<Unit filename="core/Vector2.hpp" />
+		<Unit filename="core/Wallet.hpp" />
+		<Unit filename="core_building/Defend.hpp" />
+		<Unit filename="core_building/Research.hpp" />
+		<Unit filename="core_building/Resources.hpp" />
+		<Unit filename="core_building/Summoning.hpp" />
+		<Unit filename="core_building/Supply.hpp" />
+		<Unit filename="data/genus/GENUS_DEMON/EVOLUTION.json" />
+		<Unit filename="data/genus/GENUS_DWARF/EVOLUTION.json" />
+		<Unit filename="data/genus/GENUS_ELF/EVOLUTION.json" />
+		<Unit filename="data/genus/GENUS_GOBLIN/EVOLUTION.json" />
+		<Unit filename="data/genus/GENUS_HUMAN/EVOLUTION.json" />
+		<Unit filename="data/genus/GENUS_ORC/EVOLUTION.json" />
+		<Unit filename="entity/Game_master.cpp" />
+		<Unit filename="entity/Game_master.hpp" />
+		<Unit filename="entity/Player_Wallet.cpp" />
+		<Unit filename="entity/Player_Wallet.hpp" />
+		<Unit filename="main.cpp" />
+		<Unit filename="map/Map_Loader.cpp" />
+		<Unit filename="map/Map_Loader.hpp" />
+		<Unit filename="map/Master_map.cpp" />
+		<Unit filename="map/Master_map.hpp" />
+		<Unit filename="map/Player_map.cpp" />
+		<Unit filename="map/Player_map.hpp" />
+		<Unit filename="system/Attack.hpp" />
+		<Unit filename="system/Building_Creator.hpp" />
+		<Unit filename="system/Building_Selection_Bridge.hpp" />
+		<Unit filename="system/Dead_entity.cpp" />
+		<Unit filename="system/Dead_entity.hpp" />
+		<Unit filename="system/Entity_Factory.cpp" />
+		<Unit filename="system/Entity_Factory.hpp" />
+		<Unit filename="system/Evolution.hpp" />
+		<Unit filename="system/Graphic.hpp" />
+		<Unit filename="system/Star.hpp" />
+		<Unit filename="system/move.hpp" />
+		<Unit filename="unit/Commander.hpp" />
+		<Unit filename="unit/General.hpp" />
+		<Unit filename="unit/Hero.hpp" />
+		<Unit filename="unit/Unit.cpp" />
+		<Unit filename="unit/Unit.hpp" />
+		<Extensions>
+			<DoxyBlocks>
+				<comment_style block="0" line="1" />
+				<doxyfile_project />
+				<doxyfile_build />
+				<doxyfile_warnings />
+				<doxyfile_output />
+				<doxyfile_dot />
+				<general />
+			</DoxyBlocks>
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

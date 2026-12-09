@@ -1,0 +1,826 @@
+# depslib dependency file v1.0
+1796747871 source:e:\rts\building\building.cpp
+	"Building.hpp"
+	"../map/Master_map.hpp"
+	"../entity/Game_master.hpp"
+	"../entity/Player_Wallet.hpp"
+	"../system/Dead_entity.hpp"
+	"../system/Entity_Factory.hpp"
+	"../map/Player_map.hpp"
+	<cstddef>
+
+1793124365 e:\rts\building\building.h
+	<variant>
+	<memory>
+	<queue>
+	<optional>
+	"../core/Types.h"
+	"../core/Specifications.h"
+	"../core/Position.h"
+	"../core_building/Defend.h"
+	"../core_building/Supply.h"
+	"../core_building/Summoning.h"
+	"../core_building/Resources.h"
+	"../core_building/Research.h"
+	"../system/Dead_entity.h"
+
+1793125603 e:\rts\core\types.h
+	<cstdint>
+
+1792760131 e:\rts\core\specifications.h
+	<variant>
+	<cstdint>
+	<utility>
+	"Types.h"
+	"Stat_Growth.h"
+
+1792760267 e:\rts\core\stat_growth.h
+
+1791982448 e:\rts\core\collider.h
+	<utility>
+	"../core/Types.h"
+	"../core/Vector2.h"
+
+1791975900 e:\rts\core\vector2.h
+	<cmath>
+	<cstdint>
+
+1791974843 e:\rts\core_building\defend.h
+	<array>
+	<cstdint>
+	<cstddef>
+	"../core/Types.h"
+
+1791975545 e:\rts\core_building\supply.h
+	<cstdint>
+
+1792748969 e:\rts\core_building\summoning.h
+	<vector>
+	<deque>
+	<utility>
+	<cstdint>
+	<cstddef>
+	<variant>
+	"../core/Types.h"
+
+1791975446 e:\rts\core_building\resources.h
+	<cstdint>
+
+1791980539 e:\rts\core_building\research.h
+	<cstdint>
+	<vector>
+	<optional>
+	<utility>
+	"../core/Types.h"
+
+1793297797 e:\rts\system\dead_entity.h
+	<cstdint>
+
+1793289227 e:\rts\entity\player_wallet.h
+	<memory>
+	<vector>
+	<optional>
+	"../core/Wallet.h"
+
+1793278730 e:\rts\core\wallet.h
+	<optional>
+	<memory>
+	<array>
+	<vector>
+	<cstdint>
+	"Types.h"
+
+1792842040 e:\rts\system\entity_factory.h
+	<variant>
+	<memory>
+	"../core/Types.h"
+	"../core/Vector2.h"
+
+1796827822 source:e:\rts\main.cpp
+	"AI/AI_STUPID.hpp"
+	"bot/bot.hpp"
+	"building/Building.hpp"
+	"building/Core.hpp"
+	"building/Dungeon.hpp"
+	"core/Address.hpp"
+	"core/Effect.hpp"
+	"core/General_Stats.hpp"
+	"core/Position.hpp"
+	"core/Specifications.hpp"
+	"core/Stat_Growth.hpp"
+	"core/Time_Reservation.hpp"
+	"core/Type_Definitions.hpp"
+	"core/Types.hpp"
+	"core/Unit_Stats.hpp"
+	"core/Vector2.hpp"
+	"core/Wallet.hpp"
+	"core_building/Defend.hpp"
+	"core_building/Research.hpp"
+	"core_building/Resources.hpp"
+	"core_building/Summoning.hpp"
+	"core_building/Supply.hpp"
+	"entity/Game_master.hpp"
+	"entity/Player_Wallet.hpp"
+	"map/map_loader.hpp"
+	"map/Master_map.hpp"
+	"map/Player_map.hpp"
+	"system/Attack.hpp"
+	"system/Building_Creator.hpp"
+	"system/Building_Selection_Bridge.hpp"
+	"system/Dead_entity.hpp"
+	"system/Entity_Factory.hpp"
+	"system/Evolution.hpp"
+	"system/Graphic.hpp"
+	"system/move.hpp"
+	"system/Star.hpp"
+	"unit/Unit.hpp"
+	"unit/Commander.hpp"
+	"unit/General.hpp"
+	"unit/Hero.hpp"
+	<iostream>
+
+1792751477 e:\rts\core\address.h
+	<filesystem>
+	<string>
+	"Types.h"
+
+1791980600 e:\rts\core\effect.h
+	<cstdint>
+	<vector>
+	<utility>
+	"Types.h"
+
+1792761447 e:\rts\core\unit_stats.h
+	<array>
+	<cstdint>
+	<vector>
+	"Types.h"
+	"Stat_Growth.h"
+
+1793340710 e:\rts\unit\unit.h
+	<memory>
+	<array>
+	<vector>
+	<cstdint>
+	<utility>
+	"../core/Specifications.h"
+	"../core/Unit_Stats.h"
+	"../core/Position.h"
+	"../core/Effect.h"
+	"../core/Stat_Growth.h"
+
+1792055500 e:\rts\unit\commander.h
+	"Unit.h"
+
+1792055489 e:\rts\unit\general.h
+	"Unit.h"
+
+1793343481 e:\rts\unit\hero.h
+	"Commander.h"
+	"General.h"
+	"Unit.h"
+
+1792842701 e:\rts\building\core.h
+	<memory>
+	"Building.h"
+
+1792842732 e:\rts\building\dungeon.h
+	<memory>
+	"Building.h"
+
+1791265948 e:\rts\map\map_loader.h
+	<vector>
+	<optional>
+	<filesystem>
+	<string>
+	"../core/Types.h"
+
+1793279330 e:\rts\map\master_map.h
+	<variant>
+	<optional>
+	<vector>
+	<array>
+	<functional>
+	<cstdint>
+	"../core/Types.h"
+	"../core/Vector2.h"
+	"../core/Position.h"
+
+1793337812 e:\rts\entity\game_master.h
+	<vector>
+	<memory>
+	<algorithm>
+
+1796202896 source:e:\rts\building\core.cpp
+	"Core.hpp"
+	"../entity/Player_Wallet.hpp"
+	<optional>
+
+1796397346 source:e:\rts\building\dungeon.cpp
+	"Dungeon.hpp"
+	"../entity/Player_Wallet.hpp"
+	"../system/Entity_Factory.hpp"
+
+1796827916 source:e:\rts\map\map_loader.cpp
+	"Map_Loader.hpp"
+	"Master_map.hpp"
+	"../core/Address.hpp"
+	<fstream>
+	<cstdint>
+
+1796740887 source:e:\rts\map\master_map.cpp
+	"master_map.hpp"
+	"../core/Types.hpp"
+	"../core/Position.hpp"
+	"../Unit/Commander.hpp"
+	"../Unit/General.hpp"
+	"../Unit/Hero.hpp"
+	"../Unit/Unit.hpp"
+	"../Building/Building.hpp"
+	"../Building/Core.hpp"
+	"../Building/Dungeon.hpp"
+	<cmath>
+	<optional>
+	<queue>
+	<cstddef>
+	<cmath>
+
+1796823734 source:e:\rts\map\player_map.cpp
+	"Player_map.hpp"
+	"../building/Building.hpp"
+	"../building/Core.hpp"
+	"../building/Dungeon.hpp"
+	"../unit/Commander.hpp"
+	"../unit/General.hpp"
+	"../unit/Hero.hpp"
+	"../unit/Unit.hpp"
+	<functional>
+
+1793282318 e:\rts\map\player_map.h
+	<memory>
+	<vector>
+	<variant>
+	"../core/Time_Reservation.h"
+	"../core/Types.h"
+	"../core/Vector2.h"
+	"Master_map.h"
+	"../entity/Player_Wallet.h"
+
+1796397638 source:e:\rts\system\dead_entity.cpp
+	"Dead_entity.hpp"
+	"../unit/Commander.hpp"
+	"../unit/General.hpp"
+	"../unit/Hero.hpp"
+	"../unit/Unit.hpp"
+	"../building/Building.hpp"
+	"../building/Core.hpp"
+	"../building/Dungeon.hpp"
+	"../entity/Game_master.hpp"
+	"../entity/Player_Wallet.hpp"
+	"../map/Master_map.hpp"
+	"../map/Player_map.hpp"
+	<memory>
+
+1794958252 source:e:\rts\unit\commander.cpp
+	"Commander.hpp"
+
+1794958256 source:e:\rts\unit\general.cpp
+	"General.hpp"
+
+1794958260 source:e:\rts\unit\hero.cpp
+	"Hero.hpp"
+
+1796823698 source:e:\rts\unit\unit.cpp
+	"Unit.hpp"
+	"../entity/Player_Wallet.hpp"
+	"../map/Master_map.hpp"
+	"../entity/Game_master.hpp"
+	<unordered_set>
+	<algorithm>
+	<limits>
+	<cmath>
+
+1792805753 e:\rts\core\position.h
+	<utility>
+	"../core/Types.h"
+	"../core/Vector2.h"
+
+1796206080 source:e:\rts\entity\game_master.cpp
+	"Game_master.hpp"
+	"../unit/Unit.hpp"
+	"../building/Building.hpp"
+	"../map/Player_map.hpp"
+	"../map/Master_map.hpp"
+
+1796213261 source:e:\rts\system\entity_factory.cpp
+	"Entity_Factory.hpp"
+	"../core/Address.hpp"
+	"../building/Building.hpp"
+	"../building/Core.hpp"
+	"../building/Dungeon.hpp"
+	"../unit/Commander.hpp"
+	"../unit/General.hpp"
+	"../unit/Hero.hpp"
+	"../unit/Unit.hpp"
+	"../entity/Player_Wallet.hpp"
+	"../entity/Game_master.hpp"
+	"../map/Master_map.hpp"
+	<filesystem>
+	<bit>
+	<fstream>
+	<array>
+	<cstddef>
+	<stdexcept>
+	<type_traits>
+
+1796748156 source:e:\rts\entity\player_wallet.cpp
+	"Player_Wallet.hpp"
+	"../unit/Unit.hpp"
+	"../unit/Hero.hpp"
+	"../unit/General.hpp"
+	"../unit/Commander.hpp"
+	"../building/Building.hpp"
+	"../building/Core.hpp"
+	"../building/Dungeon.hpp"
+	"../system/Dead_entity.hpp"
+	<algorithm>
+	<vector>
+	<variant>
+	<functional>
+	<cmath>
+	<numbers>
+	<unordered_set>
+
+1793266239 e:\rts\core\time_reservation.h
+	<vector>
+	<algorithm>
+	<cmath>
+	<cstdint>
+	<limits>
+
+1793189632 e:\rts\pathfinding\time_reservation.h
+	<vector>
+	<algorithm>
+	<cstdint>
+	<limits>
+
+1793195023 source:e:\rts\system\pathfinding.cpp
+	"../core/Time_Reservation.h"
+
+1795196870 source:e:\rts\system\attack.cpp
+	"Attack.hpp"
+	"../building/Building.hpp"
+	"../building/Core.hpp"
+	"../building/Dungeon.hpp"
+	"../unit/Commander.hpp"
+	"../unit/General.hpp"
+	"../unit/Hero.hpp"
+	"../unit/Unit.hpp"
+	<variant>
+
+1790723380 e:\rts\system\attack.h
+	<variant>
+	<optional>
+	"../core/Types.h"
+
+1796307002 e:\rts\building\building.hpp
+	<variant>
+	<memory>
+	<queue>
+	<optional>
+	"../core/Types.hpp"
+	"../core/Specifications.hpp"
+	"../core/Position.hpp"
+	"../core_building/Defend.hpp"
+	"../core_building/Supply.hpp"
+	"../core_building/Summoning.hpp"
+	"../core_building/Resources.hpp"
+	"../core_building/Research.hpp"
+
+1796809592 e:\rts\core\types.hpp
+	<cstdint>
+
+1795075883 e:\rts\core\specifications.hpp
+	<variant>
+	<cstdint>
+	<utility>
+	"Types.hpp"
+	"Type_Definitions.hpp"
+	"Stat_Growth.hpp"
+
+1794950447 e:\rts\core\stat_growth.hpp
+	<cstdint>
+
+1796150919 e:\rts\core\position.hpp
+	<utility>
+	"../core/Types.hpp"
+	"../core/Vector2.hpp"
+
+1796823668 e:\rts\core\vector2.hpp
+
+1796195399 e:\rts\core_building\defend.hpp
+	<array>
+	<cstdint>
+	<cstddef>
+	<optional>
+	"../core/Types.hpp"
+	"../core/Type_Definitions.hpp"
+
+1794332540 e:\rts\core_building\supply.hpp
+	<cstdint>
+
+1796150919 e:\rts\core_building\summoning.hpp
+	<cstdint>
+	<array>
+	<deque>
+	<utility>
+	"../core/Types.hpp"
+	"../core/Type_Definitions.hpp"
+
+1794954055 e:\rts\core_building\resources.hpp
+	<cstdint>
+
+1794958293 e:\rts\core_building\research.hpp
+	<cstdint>
+	<vector>
+	<array>
+	<optional>
+	<utility>
+	"../core/Types.hpp"
+
+1794954282 e:\rts\system\dead_entity.hpp
+	<cstdint>
+	<memory>
+
+1796154787 e:\rts\building\core.hpp
+	<memory>
+	"../core_building/Research.hpp"
+	"../core_building/Resources.hpp"
+	"../core_building/Supply.hpp"
+	"../core/Specifications.hpp"
+	"../core/Position.hpp"
+
+1796397563 e:\rts\building\dungeon.hpp
+	<memory>
+	<optional>
+	<array>
+	<cstdint>
+	"../core_building/Summoning.hpp"
+	"../core/Specifications.hpp"
+	"../core/Position.hpp"
+
+1796330561 e:\rts\core\address.hpp
+	<filesystem>
+	<string>
+	<variant>
+	"Types.hpp"
+
+1794332115 e:\rts\core\effect.hpp
+	<cstdint>
+	<vector>
+	<utility>
+	"Types.hpp"
+
+1796754752 e:\rts\core\time_reservation.hpp
+	<vector>
+	<algorithm>
+	<cmath>
+	<cstdint>
+	<limits>
+
+1796809018 e:\rts\core\unit_stats.hpp
+	<array>
+	<cstdint>
+	<variant>
+	<optional>
+	"Types.hpp"
+	"Type_Definitions.hpp"
+	"Stat_Growth.hpp"
+
+1796823784 e:\rts\core\wallet.hpp
+	<optional>
+	<memory>
+	<array>
+	<vector>
+	<cstdint>
+	"Types.hpp"
+
+1796823668 e:\rts\entity\game_master.hpp
+	<vector>
+	<memory>
+	<algorithm>
+	"../core/Effect.hpp"
+
+1796747849 e:\rts\entity\player_wallet.hpp
+	<memory>
+	<vector>
+	<optional>
+	"../core/Wallet.hpp"
+
+1796284198 e:\rts\map\map_loader.hpp
+	<vector>
+	<optional>
+	<filesystem>
+	<fstream>
+	<string>
+	"../core/Types.hpp"
+
+1796823306 e:\rts\map\master_map.hpp
+	<variant>
+	<optional>
+	<vector>
+	<array>
+	<functional>
+	<cstdint>
+	"../core/Type_Definitions.hpp"
+	"../core/Types.hpp"
+	"../core/Vector2.hpp"
+	"../core/Position.hpp"
+
+1796748897 e:\rts\map\player_map.hpp
+	<memory>
+	<vector>
+	<variant>
+	"../core/Time_Reservation.hpp"
+	"../core/Types.hpp"
+	"../core/Vector2.hpp"
+	"Master_map.hpp"
+	"../entity/Player_Wallet.hpp"
+
+1795194379 e:\rts\system\attack.hpp
+	<variant>
+	<optional>
+	"../core/Types.hpp"
+	"../core/Type_Definitions.hpp"
+
+1795076175 e:\rts\system\entity_factory.hpp
+	<variant>
+	<memory>
+	"../core/Types.hpp"
+	"../core/Type_Definitions.hpp"
+	"../core/Vector2.hpp"
+
+1796759617 e:\rts\unit\unit.hpp
+	<memory>
+	<array>
+	<vector>
+	<variant>
+	<cstdint>
+	<utility>
+	"../core/Unit_Stats.hpp"
+	"../core/Position.hpp"
+	"../core/Effect.hpp"
+	"../core/Stat_Growth.hpp"
+
+1796313349 e:\rts\unit\commander.hpp
+	<array>
+	<cstdint>
+	"Unit.hpp"
+
+1796313701 e:\rts\unit\general.hpp
+	<cstdint>
+	"Unit.hpp"
+	"../core/General_Stats.hpp"
+
+1793358429 e:\rts\unit\hero.hpp
+	"Commander.hpp"
+	"General.hpp"
+	"Unit.hpp"
+
+1794404925 source:e:\rts\system\evolution.cpp
+	"Evolution.hpp"
+	"json.hpp"
+	"../core/Types.hpp"
+	"../core/Address.hpp"
+	"../unit/Unit.hpp"
+	<array>
+	<optional>
+	<fstream>
+	<filesystem>
+
+1787510671 e:\rts\system\json.hpp
+	<algorithm>
+	<cstddef>
+	<functional>
+	<initializer_list>
+	<iosfwd>
+	<iterator>
+	<memory>
+	<string>
+	<utility>
+	<vector>
+	<utility>
+	<algorithm>
+	<array>
+	<forward_list>
+	<iterator>
+	<map>
+	<optional>
+	<string>
+	<tuple>
+	<type_traits>
+	<unordered_map>
+	<utility>
+	<valarray>
+	<cstddef>
+	<exception>
+	<numeric>
+	<stdexcept>
+	<string>
+	<vector>
+	<array>
+	<cstddef>
+	<cstdint>
+	<string>
+	<utility>
+	<type_traits>
+	<stdint.h>
+	<stdint.h>
+	<version>
+	<cstdlib>
+	<cassert>
+	<compare>
+	<cstddef>
+	<array>
+	<cstddef>
+	<type_traits>
+	<utility>
+	<limits>
+	<string>
+	<tuple>
+	<type_traits>
+	<utility>
+	<iterator>
+	<cstdint>
+	<map>
+	<memory>
+	<string>
+	<vector>
+	<cstring>
+	<string>
+	<utility>
+	<experimental/filesystem>
+	<filesystem>
+	<optional>
+	<algorithm>
+	<iterator>
+	<string>
+	<tuple>
+	<type_traits>
+	<utility>
+	<valarray>
+	<vector>
+	<cstddef>
+	<iterator>
+	<tuple>
+	<utility>
+	<ranges>
+	<cstddef>
+	<string>
+	<cstdint>
+	<tuple>
+	<utility>
+	<cstdint>
+	<cstddef>
+	<functional>
+	<algorithm>
+	<array>
+	<cmath>
+	<cstddef>
+	<cstdint>
+	<cstdio>
+	<cstring>
+	<iterator>
+	<limits>
+	<string>
+	<utility>
+	<vector>
+	<bit>
+	<array>
+	<cstddef>
+	<cstring>
+	<iterator>
+	<memory>
+	<numeric>
+	<string>
+	<type_traits>
+	<utility>
+	<cstdio>
+	<istream>
+	<cstddef>
+	<string>
+	<type_traits>
+	<utility>
+	<vector>
+	<array>
+	<clocale>
+	<cstddef>
+	<cstdio>
+	<cstdlib>
+	<initializer_list>
+	<string>
+	<utility>
+	<vector>
+	<cstdint>
+	<utility>
+	<string>
+	<cmath>
+	<cstdint>
+	<functional>
+	<string>
+	<utility>
+	<vector>
+	<cstddef>
+	<limits>
+	<iterator>
+	<type_traits>
+	<cstddef>
+	<iterator>
+	<utility>
+	<type_traits>
+	<algorithm>
+	<cctype>
+	<cerrno>
+	<cstdlib>
+	<iosfwd>
+	<limits>
+	<numeric>
+	<string>
+	<utility>
+	<vector>
+	<initializer_list>
+	<utility>
+	<algorithm>
+	<array>
+	<map>
+	<cmath>
+	<cstdint>
+	<cstring>
+	<limits>
+	<string>
+	<utility>
+	<vector>
+	<algorithm>
+	<cstddef>
+	<iterator>
+	<memory>
+	<string>
+	<vector>
+	<ios>
+	<ostream>
+	<algorithm>
+	<array>
+	<clocale>
+	<cmath>
+	<cstddef>
+	<cstdint>
+	<cstdio>
+	<limits>
+	<string>
+	<iomanip>
+	<type_traits>
+	<utility>
+	<array>
+	<cmath>
+	<cstdint>
+	<cstring>
+	<limits>
+	<type_traits>
+	<functional>
+	<initializer_list>
+	<iterator>
+	<memory>
+	<stdexcept>
+	<type_traits>
+	<utility>
+	<vector>
+	<any>
+	<string_view>
+
+1796330672 e:\rts\system\evolution.hpp
+	<array>
+	<optional>
+	"../core/Types.hpp"
+	"json.hpp"
+
+1795773397 e:\rts\core\type_definitions.hpp
+	<variant>
+	<vector>
+	"types.hpp"
+
+1796313349 e:\rts\core\general_stats.hpp
+
+1796314032 e:\rts\ai\ai_stupid.hpp
+
+1796310821 e:\rts\system\building_creator.hpp
+
+1796311332 e:\rts\system\move.hpp
+
+1796311694 e:\rts\system\star.hpp
+
+1796827338 e:\rts\bot\bot.hpp
+
+1796827872 e:\rts\system\building_selection_bridge.hpp
+
+1796823004 e:\rts\system\graphic.hpp
+
